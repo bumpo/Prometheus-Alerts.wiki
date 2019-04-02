@@ -29,7 +29,7 @@ http://docs.grafana.org/
 
 3. Create a PersistentVolume for Prometheus and Grafana: 
 
-```
+```yaml
 kind: PersistentVolume
 apiVersion: v1
 metadata:
@@ -46,7 +46,7 @@ spec:
 ```
 4. Create a PersistentVolume for Alertmanager: 
 
-```
+```yaml
 kind: PersistentVolume
 apiVersion: v1
 metadata:
@@ -69,7 +69,7 @@ spec:
 
 5. Prometheus, Grafana and AlertManager will need services configured so they can be reached externally. Example:
 
-```
+```yaml
 apiVersion: v1
 kind: Service
 metadata:
@@ -116,7 +116,7 @@ It is extremely important you ensure that no trailing white spaces are saved int
 
 `kubectl edit configmap prometheus-alertmanager -n monitoring`
 
-```
+```yaml
 apiVersion: v1
 data:
   alertmanager.yml: |
@@ -161,7 +161,7 @@ Be sure to leave '|' as this indicates to Yaml that all below are included under
 
 Here is a base set of alerts to be used as a starting point and example to future alert creation:
 
-```
+```yaml
       - alert: high_cpu_load
         expr: node_load1 > 1.5
         for: 30s
@@ -190,7 +190,7 @@ Here is a base set of alerts to be used as a starting point and example to futur
 
 Here is an example of how these should fit within the configmap: 
 
-```
+```yaml
 apiVersion: v1
 data:
   alerts: |
