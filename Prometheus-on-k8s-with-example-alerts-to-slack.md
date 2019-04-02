@@ -157,7 +157,7 @@ data:
 ```
 
 ### Note:
-Be sure to leave '|' as this indicates to Yaml that all below are included under the alerts header.
+Be sure to leave '|' as this indicates to YAML that any indented text that follows should be interpreted as a multi-line scalar value
 
 Here is a base set of alerts to be used as a starting point and example to future alert creation:
 
