@@ -1,0 +1,1 @@
+[Alerting with Prometheus in K8s to Slack](https://github.com/bumpo/Prometheus-Alerts/wiki/Prometheus-on-k8s-with-example-alerts-to-slack)
